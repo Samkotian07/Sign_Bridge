@@ -1,0 +1,15 @@
+# SignBridge Agent — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# LiveKit real-time SDK
+livekit>=1.0.0
+livekit-agents>=1.0.0
+
+# AI / ML
+tensorflow>=2.15.0
+numpy>=1.24.0
+Pillow>=10.0.0
+opencv-python>=4.8.0
+
+# Utilities
+python-dotenv>=1.0.0
