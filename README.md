@@ -62,7 +62,7 @@ These were looked at while choosing training data. Only the dataset in the table
 
 | Dataset | Content | Link | Used for training |
 |---|---|---|---|
-| ISL fingerspelling set (this project) | A to Z (+ 1 to 9 in the earlier run) | `<ADD_DATASET_URL>` | Yes |
+| ISL fingerspelling set (this project) | A to Z (+ 1 to 9 in the earlier run) | (https://www.kaggle.com/datasets/rushilverma07/indian-sign-language-alphabet-dataset) | Yes |
 | ISL Alphabet Dataset (ayeshatasnim-h) | ISL alphabet images | https://github.com/ayeshatasnim-h/Indian-Sign-Language-dataset | No |
 | RealSign ISL Dataset (PES University) | Fingerspelled ISL alphabets, multiple signers | https://github.com/RealSign62/RealSign-Indian-Sign-Language-Dataset | No |
 | ISL Fingerspelling Image Dataset (IEEE DataPort) | 35 classes, about 400 images each, subscription required | https://ieee-dataport.org/documents/isl-fingerspelling-image-dataset | No |
